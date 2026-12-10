@@ -3,8 +3,8 @@
 面向 agent loop 的决策小模型：工具选择、意图路由、候选打分、带校准的置信度输出。
 基于 Qwen3.5-0.8B-Base，route-3 架构（训练 branch / 推理 fork），决策头读第 16 层隐状态。
 
-- **权重**：[tsmarshal/System-One-0.8B-v2.2](https://huggingface.co/tsmarshal/System-One-0.8B-v2.2)（Hugging Face）
-- **成绩**：Decision Index 0.3（本地重建套件口径）public index **21.27**，同尺寸档公开可验证第二（超过 JPT-0.8B 19.37）；域内 ECE **0.027**（校准第一梯队）；推理中位延迟 ~54ms
+- **权重**：[tsmarshal/System-One-0.8B-v2.4](https://huggingface.co/tsmarshal/System-One-0.8B-v2.4)（Hugging Face，当前最优）· [v2.2](https://huggingface.co/tsmarshal/System-One-0.8B-v2.2)（历史版本）
+- **成绩**：Decision Index 0.3（本地重建套件口径）public index **21.76**，超过 JPT-0.8B（19.37）；域内 ECE **0.027**（校准第一梯队）；推理中位延迟 ~54ms
 - **许可**：代码 Apache-2.0；权重跟随 Qwen3.5 底座许可
 
 ## 核心设计
@@ -40,7 +40,7 @@
 export SLM_ROOT=/path/to/workspace
 python src/systemone_server.py \
   --base Qwen/Qwen3.5-0.8B-Base \
-  --weights /path/to/System-One-0.8B-v2.2 \
+  --weights /path/to/System-One-0.8B-v2.4 \
   --read_layer 16 --port 8000
 
 # 2. 请求示例
@@ -52,7 +52,7 @@ curl -s http://127.0.0.1:8000/v1/systemone -H 'Content-Type: application/json' -
 # → {"selected": 0, "probabilities": [0.93, 0.02, 0.05], ...}
 
 # 3. 训练（8×L40S 48GB 参考配置，~10h/1.3M 决策）
-bash scripts/launch_v22.sh   # 需先按 docs/datasets.md 构建数据
+bash scripts/chain_v24.sh    # 数据构建→训练→后处理→DI 全链条，需先按 docs/datasets.md 构建数据
 ```
 
 ## 评测口径披露
@@ -65,8 +65,9 @@ DI 0.3 分数基于**服务器本地重建套件**（行数与官方 manifest �
 |---|---|---|---|
 | v2.0 | 31.8 万 | — | 子集验证 |
 | v2.1 | 106 万 | 13.65 | 全量首训 |
-| **v2.2** | 129 万（+DI-train 增强） | **21.27** | 当前发布版 |
-| v2.3 | 129 万（配方修正） | 20.94 | 与 v2.2 打平，配方教训见 docs/results.md |
+| v2.2 | 129 万（+DI-train 增强） | 21.27 | 首次超过 JPT-0.8B |
+| v2.3 | 129 万（配方修正） | 20.94 | 瘦身减分，验证"容量非瓶颈项在增强源" |
+| **v2.4** | 129 万（并集配方） | **21.76** | 当前发布版；FinEntity/SGD/GSM8K 创新高，tools 域小幅回落 |
 
 ## License
 
