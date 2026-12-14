@@ -1,0 +1,47 @@
+{
+ "selection_rule": "lowest ckpt_dev NLL among candidates; test_ood never consulted",
+ "candidates": {
+  "snapshot_12526": {
+   "ckpt_dev_nll": 1.067,
+   "ckpt_dev_acc": 0.586
+  },
+  "snapshot_25052": {
+   "ckpt_dev_nll": 0.954,
+   "ckpt_dev_acc": 0.643
+  },
+  "snapshot_37578": {
+   "ckpt_dev_nll": 0.8223,
+   "ckpt_dev_acc": 0.6795
+  },
+  "final": {
+   "ckpt_dev_nll": 0.7747,
+   "ckpt_dev_acc": 0.6897
+  },
+  "best": {
+   "ckpt_dev_nll": 0.7747,
+   "ckpt_dev_acc": 0.6897
+  },
+  "avg_last2": {
+   "ckpt_dev_nll": 0.7828,
+   "ckpt_dev_acc": 0.692
+  },
+  "soup_all": {
+   "ckpt_dev_nll": 0.7808,
+   "ckpt_dev_acc": 0.6747
+  },
+  "base_blend_0.3": {
+   "ckpt_dev_nll": 0.7562,
+   "ckpt_dev_acc": 0.6985
+  },
+  "base_blend_0.5": {
+   "ckpt_dev_nll": 0.7987,
+   "ckpt_dev_acc": 0.6827
+  }
+ },
+ "winner": "base_blend_0.3",
+ "snapshots_used": [
+  "snapshot_12526",
+  "snapshot_25052",
+  "snapshot_37578"
+ ]
+}

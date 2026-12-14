@@ -1,0 +1,2966 @@
+{
+ "run": "/mnt/slm/runs/main_v22/selected",
+ "mode": "full",
+ "read_layer": 16,
+ "temperatures": {
+  "choice:2-4": 1.25,
+  "choice": 1.5,
+  "choice:5-9": 1.5,
+  "choice:10-25": 1.95,
+  "noul:2-4": 1.0,
+  "noul": 1.0,
+  "choice:26+": 2.0,
+  "score:5-9": 1.65,
+  "score": 2.4,
+  "score:2-4": 3.0,
+  "score:10-25": 3.0
+ },
+ "in_domain": {
+  "raw_T1": {
+   "n": 4000,
+   "acc": 0.6985,
+   "nll": 0.7562,
+   "brier": 0.3788,
+   "ece": 0.0325,
+   "mce": 0.0842,
+   "by_type": {
+    "choice": [
+     0.6931,
+     3353
+    ],
+    "noul": [
+     0.7291,
+     635
+    ],
+    "score": [
+     0.5833,
+     12
+    ]
+   },
+   "by_option_bucket": {
+    "10-25": [
+     0.6873,
+     307
+    ],
+    "2-4": [
+     0.7192,
+     3098
+    ],
+    "5-9": [
+     0.5571,
+     420
+    ],
+    "26+": [
+     0.6914,
+     175
+    ]
+   },
+   "by_upstream": {
+    "tasksource/procedural-typed-decisions": [
+     0.7495,
+     475
+    ],
+    "openai/gsm8k": [
+     0.6757,
+     74
+    ],
+    "dynabench/dynasent": [
+     0.8472,
+     72
+    ],
+    "cais/mmlu": [
+     0.7571,
+     70
+    ],
+    "Rowan/hellaswag": [
+     0.5571,
+     70
+    ],
+    "alisawuffles/WANLI": [
+     0.6618,
+     68
+    ],
+    "massive": [
+     0.8448,
+     58
+    ],
+    "BPoMP (Benchmark of Perturbations of Metrical Poetry, Zenodo 7299879)": [
+     0.9298,
+     57
+    ],
+    "hover-nlp/hover": [
+     0.7193,
+     57
+    ],
+    "amazon-science/esci-data": [
+     0.6071,
+     56
+    ],
+    "allenai/winogrande": [
+     0.7636,
+     55
+    ],
+    "nvidia/When2Call": [
+     0.9273,
+     55
+    ],
+    "google-research-datasets/dstc8-schema-guided-dialogue": [
+     0.8627,
+     51
+    ],
+    "cfcolor (Colour Futures, University of Toronto)": [
+     0.5294,
+     51
+    ],
+    "clinc/oos-eval": [
+     0.7843,
+     51
+    ],
+    "tasksource/doc-nli": [
+     0.88,
+     50
+    ],
+    "squad2": [
+     0.78,
+     50
+    ],
+    "multinli": [
+     0.78,
+     50
+    ],
+    "unigram/FOL-nli": [
+     0.44,
+     50
+    ],
+    "ACOS": [
+     0.8958,
+     48
+    ],
+    "vitaminc": [
+     0.7391,
+     46
+    ],
+    "tasksource/hh-rlhf": [
+     0.4889,
+     45
+    ],
+    "ParticleMedia/RAGTruth": [
+     0.75,
+     44
+    ],
+    "NUSTM/ACOS": [
+     1.0,
+     43
+    ],
+    "google/civil_comments": [
+     0.925,
+     40
+    ],
+    "nvidia/HelpSteer3": [
+     0.5789,
+     38
+    ],
+    "paws": [
+     0.7838,
+     37
+    ],
+    "tasksource/spartqa-mchoice": [
+     0.4595,
+     37
+    ],
+    "fancyzhx/ag_news": [
+     0.973,
+     37
+    ],
+    "emilyallaway/zero-shot-stance": [
+     0.6486,
+     37
+    ],
+    "coastalcph/lex_glue": [
+     0.8056,
+     36
+    ],
+    "civil_comments": [
+     0.9412,
+     34
+    ],
+    "mteb/banking77": [
+     0.6207,
+     29
+    ],
+    "GBaker/MedQA-USMLE-4-options-hf": [
+     0.3571,
+     28
+    ],
+    "tasksource/math_qa": [
+     0.2143,
+     28
+    ],
+    "declare-lab/cicero": [
+     0.7778,
+     27
+    ],
+    "tasksource/spartqa-yn": [
+     0.7692,
+     26
+    ],
+    "stanfordnlp/imdb": [
+     1.0,
+     26
+    ],
+    "Samsoup/cosmos_qa": [
+     0.64,
+     25
+    ],
+    "tasksource/seahorse_summarization_evaluation": [
+     0.8,
+     25
+    ],
+    "boolq": [
+     0.625,
+     24
+    ],
+    "Korea-MES/open_question_type": [
+     0.6087,
+     23
+    ],
+    "tasksource/stepgame": [
+     0.2174,
+     23
+    ],
+    "stanfordnlp/contract-nli": [
+     0.7391,
+     23
+    ],
+    "tomngdev/shell-safety-v2": [
+     0.5909,
+     22
+    ],
+    "tasksource/corr2cause": [
+     0.7727,
+     22
+    ],
+    "tasksource/prm800k_dpo": [
+     0.5909,
+     22
+    ],
+    "pushpdeep/UltraFeedback-paired": [
+     0.5238,
+     21
+    ],
+    "RAGTruth": [
+     0.7143,
+     21
+    ],
+    "openlifescienceai/medmcqa": [
+     0.4286,
+     21
+    ],
+    "aegis2": [
+     0.7143,
+     21
+    ],
+    "neurae/dnd_style_intents": [
+     0.9048,
+     21
+    ],
+    "allenai/qasc": [
+     0.381,
+     21
+    ],
+    "nvidia/HelpSteer2": [
+     0.55,
+     20
+    ],
+    "INK-USC/xcsr": [
+     0.5,
+     20
+    ],
+    "nvidia/Aegis-AI-Content-Safety-Dataset-2.0": [
+     0.75,
+     20
+    ],
+    "sadat2307/MSciNLI": [
+     0.5,
+     20
+    ],
+    "flaitenberger/wnut_17": [
+     0.8947,
+     19
+    ],
+    "bogdanminko/wildguardmix-cleaned": [
+     0.9474,
+     19
+    ],
+    "sileod/wikimedqa": [
+     0.5556,
+     18
+    ],
+    "tasksource/scruples": [
+     0.7222,
+     18
+    ],
+    "SemEval-2020 Task 7 subtask-2 (Humicroedit)": [
+     0.6667,
+     18
+    ],
+    "tasksource/monotonicity-entailment": [
+     0.3889,
+     18
+    ],
+    "baber/piqa": [
+     0.6111,
+     18
+    ],
+    "Team-ACE/ToolACE": [
+     0.9444,
+     18
+    ],
+    "MoE-UNC/wikihop": [
+     0.4118,
+     17
+    ],
+    "tasksource/SpaceNLI": [
+     0.5882,
+     17
+    ],
+    "mteb/AfriSentiClassification": [
+     0.4706,
+     17
+    ],
+    "masakhane/masakhanews": [
+     0.6471,
+     17
+    ],
+    "tasksource/recast": [
+     0.6471,
+     17
+    ],
+    "stanfordnlp/snli": [
+     0.75,
+     16
+    ],
+    "S-Labs/prompt-injection-dataset": [
+     0.75,
+     16
+    ],
+    "allenai/ai2_arc": [
+     0.875,
+     16
+    ],
+    "tasksource/ruletaker": [
+     0.625,
+     16
+    ],
+    "tasksource/babi_nli": [
+     0.75,
+     16
+    ],
+    "tasksource/tomi-nli": [
+     0.75,
+     16
+    ],
+    "nvidia/HelpSteer": [
+     0.5,
+     16
+    ],
+    "sihaochen/propsegment": [
+     0.8,
+     15
+    ],
+    "hendrycks/ethics": [
+     0.6,
+     15
+    ],
+    "EleutherAI/headqa": [
+     0.6,
+     15
+    ],
+    "clinc/clinc_oos": [
+     1.0,
+     14
+    ],
+    "tasksource/numer_sense": [
+     0.2143,
+     14
+    ],
+    "tasksource/temporal-nli": [
+     0.5714,
+     14
+    ],
+    "tals/vitaminc": [
+     0.5714,
+     14
+    ],
+    "SemEvalWorkshop/sem_eval_2010_task_8": [
+     0.7143,
+     14
+    ],
+    "marcov/health_fact_promptsource": [
+     0.5,
+     14
+    ],
+    "Salesforce/cos_e": [
+     0.7143,
+     14
+    ],
+    "tasksource/patent-phrase-similarity": [
+     0.5385,
+     13
+    ],
+    "community-datasets/offenseval_dravidian": [
+     0.4615,
+     13
+    ],
+    "VAST": [
+     0.5385,
+     13
+    ],
+    "dravidianlangtech/hope_edi": [
+     0.9231,
+     13
+    ],
+    "pacovaldez/stackoverflow-questions": [
+     0.2308,
+     13
+    ],
+    "iabufarha/iSarcasmEval": [
+     0.8462,
+     13
+    ],
+    "tasksource/goal-step-wikihow": [
+     0.7692,
+     13
+    ],
+    "fancyzhx/dbpedia_14": [
+     0.8333,
+     12
+    ],
+    "jpcorb20/multidogo": [
+     1.0,
+     12
+    ],
+    "Yelp/yelp_review_full": [
+     0.5,
+     12
+    ],
+    "google-research-datasets/go_emotions": [
+     0.5,
+     12
+    ],
+    "mteb/NusaX-senti": [
+     0.75,
+     12
+    ],
+    "zeroshot/twitter-financial-news-sentiment": [
+     0.6667,
+     12
+    ],
+    "tasksource/wice": [
+     0.6667,
+     12
+    ],
+    "jaredfern/codah": [
+     0.6667,
+     12
+    ],
+    "tasksource/lonli": [
+     0.5,
+     12
+    ],
+    "tasksource/conceptrules_v2": [
+     0.9091,
+     11
+    ],
+    "ehovy/race": [
+     0.6364,
+     11
+    ],
+    "tasksource/dynahate": [
+     0.4545,
+     11
+    ],
+    "tasksource/sts-companion": [
+     0.3636,
+     11
+    ],
+    "klue/klue": [
+     0.8182,
+     11
+    ],
+    "tasksource/defeasible-nli": [
+     0.7273,
+     11
+    ],
+    "tasksource/blog_authorship_corpus": [
+     0.3636,
+     11
+    ],
+    "WhereIsAI/github-issue-similarity": [
+     0.6364,
+     11
+    ],
+    "strombergnlp/rumoureval_2019": [
+     0.7,
+     10
+    ],
+    "sileod/discovery": [
+     0.1,
+     10
+    ],
+    "qbao775/PARARULE-Plus": [
+     0.9,
+     10
+    ],
+    "allenai/quartz": [
+     0.8,
+     10
+    ],
+    "lasha-nlp/CONDAQA": [
+     0.5,
+     10
+    ],
+    "tasksource/fool-me-twice": [
+     0.6,
+     10
+    ],
+    "tasksource/wikipedia-detox-votes": [
+     0.7778,
+     9
+    ],
+    "tasksource/proofwriter": [
+     0.4444,
+     9
+    ],
+    "tasksource/trec": [
+     0.8889,
+     9
+    ],
+    "fancyzhx/amazon_polarity": [
+     1.0,
+     9
+    ],
+    "juletxara/xstory_cloze": [
+     0.8889,
+     9
+    ],
+    "ColumbiaNLP/FLUTE": [
+     0.6667,
+     9
+    ],
+    "hendzh/PromptShield": [
+     1.0,
+     9
+    ],
+    "tasksource/scinli": [
+     0.625,
+     8
+    ],
+    "sileod/probability_words_nli": [
+     0.875,
+     8
+    ],
+    "amydeng2000/CREAK": [
+     0.625,
+     8
+    ],
+    "ucirvine/sms_spam": [
+     1.0,
+     8
+    ],
+    "tau/commonsense_qa": [
+     0.375,
+     8
+    ],
+    "tasksource/silicone": [
+     0.25,
+     8
+    ],
+    "tasksource/resnli": [
+     0.875,
+     8
+    ],
+    "Zhengping/UNLI": [
+     0.5,
+     8
+    ],
+    "YufeiHFUT/DocRED_origin": [
+     0.75,
+     8
+    ],
+    "ContractNLI": [
+     1.0,
+     7
+    ],
+    "tasksource/hate_speech18": [
+     0.8571,
+     7
+    ],
+    "tasksource/hans": [
+     0.7143,
+     7
+    ],
+    "tasksource/arct": [
+     0.4286,
+     7
+    ],
+    "EleutherAI/CEBaB": [
+     0.5714,
+     7
+    ],
+    "community-datasets/yahoo_answers_topics": [
+     0.4286,
+     7
+    ],
+    "jana4/turingbench-humanized": [
+     0.0,
+     7
+    ],
+    "dair-ai/emotion": [
+     0.8571,
+     7
+    ],
+    "pfb30/multi_woz_v22": [
+     0.8571,
+     7
+    ],
+    "tasksource/SDOH-NLI": [
+     0.8571,
+     7
+    ],
+    "tasksource/cycic_classification": [
+     0.7143,
+     7
+    ],
+    "neuralchemy/Prompt-injection-dataset": [
+     1.0,
+     7
+    ],
+    "allenai/swag": [
+     0.4286,
+     7
+    ],
+    "tasksource/cycic_multiplechoice": [
+     0.8571,
+     7
+    ],
+    "AndyChiang/cloth": [
+     0.5714,
+     7
+    ],
+    "IlyaGusev/headline_cause": [
+     0.8333,
+     6
+    ],
+    "legacy-datasets/banking77": [
+     1.0,
+     6
+    ],
+    "cornell-movie-review-data/rotten_tomatoes": [
+     0.6667,
+     6
+    ],
+    "SetFit/insincere-questions": [
+     0.8333,
+     6
+    ],
+    "community-datasets/proto_qa": [
+     0.3333,
+     6
+    ],
+    "tasksource/I2D2": [
+     0.6667,
+     6
+    ],
+    "sileod/mindgames": [
+     1.0,
+     6
+    ],
+    "fireworks-ai/logiqa": [
+     0.5,
+     6
+    ],
+    "tasksource/tracie": [
+     0.1667,
+     6
+    ],
+    "webis/args_me": [
+     0.6667,
+     6
+    ],
+    "tasksource/naturallogic": [
+     0.6,
+     5
+    ],
+    "joey234/nan-nli": [
+     0.4,
+     5
+    ],
+    "tasksource/folio": [
+     0.4,
+     5
+    ],
+    "theatticusproject/maud": [
+     1.0,
+     5
+    ],
+    "tasksource/cladder": [
+     0.6,
+     5
+    ],
+    "Dzeniks/hover": [
+     0.6,
+     5
+    ],
+    "tasksource/commonsense_qa_2.0": [
+     0.8,
+     5
+    ],
+    "tasksource/google_wellformed_query": [
+     0.6,
+     5
+    ],
+    "HannahRoseKirk/HatemojiBuild": [
+     0.6,
+     5
+    ],
+    "SetFit/toxic_conversations": [
+     1.0,
+     5
+    ],
+    "tasksource/acceptability-prediction": [
+     0.0,
+     5
+    ],
+    "mhardalov/exams": [
+     0.0,
+     4
+    ],
+    "google-deepmind/habermas_machine": [
+     0.25,
+     4
+    ],
+    "tasksource/feasibilityQA": [
+     0.75,
+     4
+    ],
+    "tasksource/starcon": [
+     0.75,
+     4
+    ],
+    "cambridgeltl/xcopa": [
+     1.0,
+     4
+    ],
+    "mteb/tweet_sentiment_multilingual": [
+     0.75,
+     4
+    ],
+    "oneonlee/cleansed_emocontext": [
+     0.0,
+     4
+    ],
+    "tasksource/subjectivity": [
+     0.5,
+     4
+    ],
+    "tasksource/clcd-english": [
+     0.5,
+     4
+    ],
+    "tasksource/mutual": [
+     0.75,
+     4
+    ],
+    "tasksource/webinstruct": [
+     0.75,
+     4
+    ],
+    "tasksource/TroFi": [
+     0.75,
+     4
+    ],
+    "LabHC/moral_stories": [
+     1.0,
+     4
+    ],
+    "coref-data/knowref_60k_raw": [
+     0.75,
+     4
+    ],
+    "google-research-datasets/circa": [
+     0.25,
+     4
+    ],
+    "NLI4CT-2024": [
+     1.0,
+     4
+    ],
+    "tasksource/acord": [
+     1.0,
+     4
+    ],
+    "tasksource/implicatures": [
+     0.75,
+     4
+    ],
+    "tasksource/mtop": [
+     0.75,
+     4
+    ],
+    "mteb/MassiveIntentClassification": [
+     0.75,
+     4
+    ],
+    "pietrolesci/robust_nli": [
+     0.3333,
+     3
+    ],
+    "deepset/prompt-injections": [
+     0.6667,
+     3
+    ],
+    "tweets-hate-speech-detection/tweets_hate_speech_detection": [
+     1.0,
+     3
+    ],
+    "webis/Touche23-ValueEval": [
+     1.0,
+     3
+    ],
+    "tasksource/websrc": [
+     0.6667,
+     3
+    ],
+    "tasksource/multilingual-sentiments": [
+     0.6667,
+     3
+    ],
+    "tasksource/humicroedit": [
+     0.3333,
+     3
+    ],
+    "tasksource/ethos": [
+     0.3333,
+     3
+    ],
+    "mteb/amazon_counterfactual": [
+     1.0,
+     3
+    ],
+    "hotpotqa/hotpot_qa": [
+     1.0,
+     3
+    ],
+    "wenhu/tab_fact": [
+     0.0,
+     3
+    ],
+    "nedjmaou/MLMA_hate_speech": [
+     0.6667,
+     3
+    ],
+    "google-research-datasets/poem_sentiment": [
+     0.0,
+     3
+    ],
+    "AndyChiang/dgen": [
+     1.0,
+     3
+    ],
+    "pkavumba/balanced-copa": [
+     0.6667,
+     3
+    ],
+    "tasksource/sbic": [
+     0.6667,
+     3
+    ],
+    "thagen/CNCv2": [
+     1.0,
+     3
+    ],
+    "tasksource/streusle": [
+     0.0,
+     2
+    ],
+    "tasksource/universal-joy": [
+     1.0,
+     2
+    ],
+    "tasksource/esci": [
+     0.0,
+     2
+    ],
+    "malmaud/onestop_qa": [
+     1.0,
+     2
+    ],
+    "NEUDM/mams": [
+     0.0,
+     2
+    ],
+    "tasksource/slurp": [
+     0.5,
+     2
+    ],
+    "wandb/RAGTruth-processed": [
+     0.5,
+     2
+    ],
+    "tasksource/syntactic-augmentation-nli": [
+     1.0,
+     2
+    ],
+    "PierreColombo/miam": [
+     1.0,
+     2
+    ],
+    "tasksource/wands": [
+     1.0,
+     2
+    ],
+    "tasksource/hlgd": [
+     1.0,
+     2
+    ],
+    "ludwigw/causal-reasoning-benchmarks": [
+     1.0,
+     2
+    ],
+    "tasksource/spider": [
+     1.0,
+     2
+    ],
+    "pietrolesci/robust_nli_li_ts": [
+     1.0,
+     2
+    ],
+    "orionweller/NevIR": [
+     1.0,
+     2
+    ],
+    "zapsdcn/hyperpartisan_news": [
+     0.5,
+     2
+    ],
+    "fhamborg/news_sentiment_newsmtsc": [
+     1.0,
+     2
+    ],
+    "tasksource/winodict": [
+     0.5,
+     2
+    ],
+    "nyu-mll/glue": [
+     1.0,
+     1
+    ],
+    "theatticusproject/cuad-qa": [
+     1.0,
+     1
+    ],
+    "12ml/e-CARE": [
+     1.0,
+     1
+    ],
+    "tasksource/sentfin": [
+     1.0,
+     1
+    ],
+    "nala-cub/americas_nli": [
+     0.0,
+     1
+    ],
+    "tasksource/autotnli": [
+     1.0,
+     1
+    ],
+    "community-datasets/re_dial": [
+     1.0,
+     1
+    ],
+    "allenai/quac": [
+     1.0,
+     1
+    ],
+    "idioms-collaboration/magpie": [
+     1.0,
+     1
+    ],
+    "Hate-speech-CNERG/hatexplain": [
+     0.0,
+     1
+    ],
+    "tasksource/discosense": [
+     0.0,
+     1
+    ],
+    "bhavnicksm/sentihood": [
+     1.0,
+     1
+    ],
+    "allenai/openbookqa": [
+     1.0,
+     1
+    ],
+    "tasksource/it-support-tickets": [
+     1.0,
+     1
+    ],
+    "emozilla/quality": [
+     0.0,
+     1
+    ],
+    "skg/toxigen-data": [
+     1.0,
+     1
+    ],
+    "rajpurkar/squad_v2": [
+     0.0,
+     1
+    ],
+    "allenai/prosocial-dialog": [
+     1.0,
+     1
+    ],
+    "tasksource/edos": [
+     1.0,
+     1
+    ],
+    "tasksource/scone": [
+     0.0,
+     1
+    ],
+    "tasksource/perspectrum": [
+     0.0,
+     1
+    ],
+    "michiel/xstance": [
+     1.0,
+     1
+    ],
+    "bigbio/hallmarks_of_cancer": [
+     1.0,
+     1
+    ],
+    "iSarcasmEval": [
+     0.0,
+     1
+    ]
+   },
+   "by_upstream_bucket_top": {
+    "tasksource/procedural-typed-decisions|2-4": [
+     0.7809,
+     324
+    ],
+    "tasksource/procedural-typed-decisions|5-9": [
+     0.7073,
+     82
+    ],
+    "dynabench/dynasent|2-4": [
+     0.8472,
+     72
+    ],
+    "cais/mmlu|2-4": [
+     0.7571,
+     70
+    ],
+    "Rowan/hellaswag|2-4": [
+     0.5571,
+     70
+    ],
+    "alisawuffles/WANLI|2-4": [
+     0.6618,
+     68
+    ],
+    "tasksource/procedural-typed-decisions|10-25": [
+     0.629,
+     62
+    ],
+    "massive|10-25": [
+     0.8448,
+     58
+    ],
+    "BPoMP (Benchmark of Perturbations of Metrical Poetry, Zenodo 7299879)|2-4": [
+     0.9298,
+     57
+    ],
+    "hover-nlp/hover|2-4": [
+     0.7193,
+     57
+    ],
+    "amazon-science/esci-data|2-4": [
+     0.6071,
+     56
+    ],
+    "allenai/winogrande|2-4": [
+     0.7636,
+     55
+    ],
+    "nvidia/When2Call|2-4": [
+     0.9259,
+     54
+    ],
+    "cfcolor (Colour Futures, University of Toronto)|2-4": [
+     0.5294,
+     51
+    ],
+    "clinc/oos-eval|26+": [
+     0.7843,
+     51
+    ],
+    "tasksource/doc-nli|2-4": [
+     0.88,
+     50
+    ],
+    "squad2|2-4": [
+     0.78,
+     50
+    ],
+    "multinli|2-4": [
+     0.78,
+     50
+    ],
+    "unigram/FOL-nli|2-4": [
+     0.44,
+     50
+    ],
+    "ACOS|2-4": [
+     0.8958,
+     48
+    ]
+   },
+   "reliability": [
+    {
+     "bin": 0,
+     "n": 16,
+     "conf": 0.0842,
+     "acc": 0.0
+    },
+    {
+     "bin": 1,
+     "n": 48,
+     "conf": 0.1651,
+     "acc": 0.1458
+    },
+    {
+     "bin": 2,
+     "n": 128,
+     "conf": 0.2545,
+     "acc": 0.2109
+    },
+    {
+     "bin": 3,
+     "n": 230,
+     "conf": 0.3578,
+     "acc": 0.3522
+    },
+    {
+     "bin": 4,
+     "n": 303,
+     "conf": 0.4509,
+     "acc": 0.4917
+    },
+    {
+     "bin": 5,
+     "n": 709,
+     "conf": 0.547,
+     "acc": 0.5487
+    },
+    {
+     "bin": 6,
+     "n": 434,
+     "conf": 0.6475,
+     "acc": 0.6313
+    },
+    {
+     "bin": 7,
+     "n": 354,
+     "conf": 0.7506,
+     "acc": 0.7627
+    },
+    {
+     "bin": 8,
+     "n": 363,
+     "conf": 0.853,
+     "acc": 0.7906
+    },
+    {
+     "bin": 9,
+     "n": 1415,
+     "conf": 0.9777,
+     "acc": 0.9258
+    }
+   ]
+  },
+  "calibrated": {
+   "n": 4000,
+   "acc": 0.6985,
+   "nll": 0.7334,
+   "brier": 0.3793,
+   "ece": 0.0369,
+   "mce": 0.1141,
+   "by_type": {
+    "choice": [
+     0.6931,
+     3353
+    ],
+    "noul": [
+     0.7291,
+     635
+    ],
+    "score": [
+     0.5833,
+     12
+    ]
+   },
+   "by_option_bucket": {
+    "10-25": [
+     0.6873,
+     307
+    ],
+    "2-4": [
+     0.7192,
+     3098
+    ],
+    "5-9": [
+     0.5571,
+     420
+    ],
+    "26+": [
+     0.6914,
+     175
+    ]
+   },
+   "by_upstream": {
+    "tasksource/procedural-typed-decisions": [
+     0.7495,
+     475
+    ],
+    "openai/gsm8k": [
+     0.6757,
+     74
+    ],
+    "dynabench/dynasent": [
+     0.8472,
+     72
+    ],
+    "cais/mmlu": [
+     0.7571,
+     70
+    ],
+    "Rowan/hellaswag": [
+     0.5571,
+     70
+    ],
+    "alisawuffles/WANLI": [
+     0.6618,
+     68
+    ],
+    "massive": [
+     0.8448,
+     58
+    ],
+    "BPoMP (Benchmark of Perturbations of Metrical Poetry, Zenodo 7299879)": [
+     0.9298,
+     57
+    ],
+    "hover-nlp/hover": [
+     0.7193,
+     57
+    ],
+    "amazon-science/esci-data": [
+     0.6071,
+     56
+    ],
+    "allenai/winogrande": [
+     0.7636,
+     55
+    ],
+    "nvidia/When2Call": [
+     0.9273,
+     55
+    ],
+    "google-research-datasets/dstc8-schema-guided-dialogue": [
+     0.8627,
+     51
+    ],
+    "cfcolor (Colour Futures, University of Toronto)": [
+     0.5294,
+     51
+    ],
+    "clinc/oos-eval": [
+     0.7843,
+     51
+    ],
+    "tasksource/doc-nli": [
+     0.88,
+     50
+    ],
+    "squad2": [
+     0.78,
+     50
+    ],
+    "multinli": [
+     0.78,
+     50
+    ],
+    "unigram/FOL-nli": [
+     0.44,
+     50
+    ],
+    "ACOS": [
+     0.8958,
+     48
+    ],
+    "vitaminc": [
+     0.7391,
+     46
+    ],
+    "tasksource/hh-rlhf": [
+     0.4889,
+     45
+    ],
+    "ParticleMedia/RAGTruth": [
+     0.75,
+     44
+    ],
+    "NUSTM/ACOS": [
+     1.0,
+     43
+    ],
+    "google/civil_comments": [
+     0.925,
+     40
+    ],
+    "nvidia/HelpSteer3": [
+     0.5789,
+     38
+    ],
+    "paws": [
+     0.7838,
+     37
+    ],
+    "tasksource/spartqa-mchoice": [
+     0.4595,
+     37
+    ],
+    "fancyzhx/ag_news": [
+     0.973,
+     37
+    ],
+    "emilyallaway/zero-shot-stance": [
+     0.6486,
+     37
+    ],
+    "coastalcph/lex_glue": [
+     0.8056,
+     36
+    ],
+    "civil_comments": [
+     0.9412,
+     34
+    ],
+    "mteb/banking77": [
+     0.6207,
+     29
+    ],
+    "GBaker/MedQA-USMLE-4-options-hf": [
+     0.3571,
+     28
+    ],
+    "tasksource/math_qa": [
+     0.2143,
+     28
+    ],
+    "declare-lab/cicero": [
+     0.7778,
+     27
+    ],
+    "tasksource/spartqa-yn": [
+     0.7692,
+     26
+    ],
+    "stanfordnlp/imdb": [
+     1.0,
+     26
+    ],
+    "Samsoup/cosmos_qa": [
+     0.64,
+     25
+    ],
+    "tasksource/seahorse_summarization_evaluation": [
+     0.8,
+     25
+    ],
+    "boolq": [
+     0.625,
+     24
+    ],
+    "Korea-MES/open_question_type": [
+     0.6087,
+     23
+    ],
+    "tasksource/stepgame": [
+     0.2174,
+     23
+    ],
+    "stanfordnlp/contract-nli": [
+     0.7391,
+     23
+    ],
+    "tomngdev/shell-safety-v2": [
+     0.5909,
+     22
+    ],
+    "tasksource/corr2cause": [
+     0.7727,
+     22
+    ],
+    "tasksource/prm800k_dpo": [
+     0.5909,
+     22
+    ],
+    "pushpdeep/UltraFeedback-paired": [
+     0.5238,
+     21
+    ],
+    "RAGTruth": [
+     0.7143,
+     21
+    ],
+    "openlifescienceai/medmcqa": [
+     0.4286,
+     21
+    ],
+    "aegis2": [
+     0.7143,
+     21
+    ],
+    "neurae/dnd_style_intents": [
+     0.9048,
+     21
+    ],
+    "allenai/qasc": [
+     0.381,
+     21
+    ],
+    "nvidia/HelpSteer2": [
+     0.55,
+     20
+    ],
+    "INK-USC/xcsr": [
+     0.5,
+     20
+    ],
+    "nvidia/Aegis-AI-Content-Safety-Dataset-2.0": [
+     0.75,
+     20
+    ],
+    "sadat2307/MSciNLI": [
+     0.5,
+     20
+    ],
+    "flaitenberger/wnut_17": [
+     0.8947,
+     19
+    ],
+    "bogdanminko/wildguardmix-cleaned": [
+     0.9474,
+     19
+    ],
+    "sileod/wikimedqa": [
+     0.5556,
+     18
+    ],
+    "tasksource/scruples": [
+     0.7222,
+     18
+    ],
+    "SemEval-2020 Task 7 subtask-2 (Humicroedit)": [
+     0.6667,
+     18
+    ],
+    "tasksource/monotonicity-entailment": [
+     0.3889,
+     18
+    ],
+    "baber/piqa": [
+     0.6111,
+     18
+    ],
+    "Team-ACE/ToolACE": [
+     0.9444,
+     18
+    ],
+    "MoE-UNC/wikihop": [
+     0.4118,
+     17
+    ],
+    "tasksource/SpaceNLI": [
+     0.5882,
+     17
+    ],
+    "mteb/AfriSentiClassification": [
+     0.4706,
+     17
+    ],
+    "masakhane/masakhanews": [
+     0.6471,
+     17
+    ],
+    "tasksource/recast": [
+     0.6471,
+     17
+    ],
+    "stanfordnlp/snli": [
+     0.75,
+     16
+    ],
+    "S-Labs/prompt-injection-dataset": [
+     0.75,
+     16
+    ],
+    "allenai/ai2_arc": [
+     0.875,
+     16
+    ],
+    "tasksource/ruletaker": [
+     0.625,
+     16
+    ],
+    "tasksource/babi_nli": [
+     0.75,
+     16
+    ],
+    "tasksource/tomi-nli": [
+     0.75,
+     16
+    ],
+    "nvidia/HelpSteer": [
+     0.5,
+     16
+    ],
+    "sihaochen/propsegment": [
+     0.8,
+     15
+    ],
+    "hendrycks/ethics": [
+     0.6,
+     15
+    ],
+    "EleutherAI/headqa": [
+     0.6,
+     15
+    ],
+    "clinc/clinc_oos": [
+     1.0,
+     14
+    ],
+    "tasksource/numer_sense": [
+     0.2143,
+     14
+    ],
+    "tasksource/temporal-nli": [
+     0.5714,
+     14
+    ],
+    "tals/vitaminc": [
+     0.5714,
+     14
+    ],
+    "SemEvalWorkshop/sem_eval_2010_task_8": [
+     0.7143,
+     14
+    ],
+    "marcov/health_fact_promptsource": [
+     0.5,
+     14
+    ],
+    "Salesforce/cos_e": [
+     0.7143,
+     14
+    ],
+    "tasksource/patent-phrase-similarity": [
+     0.5385,
+     13
+    ],
+    "community-datasets/offenseval_dravidian": [
+     0.4615,
+     13
+    ],
+    "VAST": [
+     0.5385,
+     13
+    ],
+    "dravidianlangtech/hope_edi": [
+     0.9231,
+     13
+    ],
+    "pacovaldez/stackoverflow-questions": [
+     0.2308,
+     13
+    ],
+    "iabufarha/iSarcasmEval": [
+     0.8462,
+     13
+    ],
+    "tasksource/goal-step-wikihow": [
+     0.7692,
+     13
+    ],
+    "fancyzhx/dbpedia_14": [
+     0.8333,
+     12
+    ],
+    "jpcorb20/multidogo": [
+     1.0,
+     12
+    ],
+    "Yelp/yelp_review_full": [
+     0.5,
+     12
+    ],
+    "google-research-datasets/go_emotions": [
+     0.5,
+     12
+    ],
+    "mteb/NusaX-senti": [
+     0.75,
+     12
+    ],
+    "zeroshot/twitter-financial-news-sentiment": [
+     0.6667,
+     12
+    ],
+    "tasksource/wice": [
+     0.6667,
+     12
+    ],
+    "jaredfern/codah": [
+     0.6667,
+     12
+    ],
+    "tasksource/lonli": [
+     0.5,
+     12
+    ],
+    "tasksource/conceptrules_v2": [
+     0.9091,
+     11
+    ],
+    "ehovy/race": [
+     0.6364,
+     11
+    ],
+    "tasksource/dynahate": [
+     0.4545,
+     11
+    ],
+    "tasksource/sts-companion": [
+     0.3636,
+     11
+    ],
+    "klue/klue": [
+     0.8182,
+     11
+    ],
+    "tasksource/defeasible-nli": [
+     0.7273,
+     11
+    ],
+    "tasksource/blog_authorship_corpus": [
+     0.3636,
+     11
+    ],
+    "WhereIsAI/github-issue-similarity": [
+     0.6364,
+     11
+    ],
+    "strombergnlp/rumoureval_2019": [
+     0.7,
+     10
+    ],
+    "sileod/discovery": [
+     0.1,
+     10
+    ],
+    "qbao775/PARARULE-Plus": [
+     0.9,
+     10
+    ],
+    "allenai/quartz": [
+     0.8,
+     10
+    ],
+    "lasha-nlp/CONDAQA": [
+     0.5,
+     10
+    ],
+    "tasksource/fool-me-twice": [
+     0.6,
+     10
+    ],
+    "tasksource/wikipedia-detox-votes": [
+     0.7778,
+     9
+    ],
+    "tasksource/proofwriter": [
+     0.4444,
+     9
+    ],
+    "tasksource/trec": [
+     0.8889,
+     9
+    ],
+    "fancyzhx/amazon_polarity": [
+     1.0,
+     9
+    ],
+    "juletxara/xstory_cloze": [
+     0.8889,
+     9
+    ],
+    "ColumbiaNLP/FLUTE": [
+     0.6667,
+     9
+    ],
+    "hendzh/PromptShield": [
+     1.0,
+     9
+    ],
+    "tasksource/scinli": [
+     0.625,
+     8
+    ],
+    "sileod/probability_words_nli": [
+     0.875,
+     8
+    ],
+    "amydeng2000/CREAK": [
+     0.625,
+     8
+    ],
+    "ucirvine/sms_spam": [
+     1.0,
+     8
+    ],
+    "tau/commonsense_qa": [
+     0.375,
+     8
+    ],
+    "tasksource/silicone": [
+     0.25,
+     8
+    ],
+    "tasksource/resnli": [
+     0.875,
+     8
+    ],
+    "Zhengping/UNLI": [
+     0.5,
+     8
+    ],
+    "YufeiHFUT/DocRED_origin": [
+     0.75,
+     8
+    ],
+    "ContractNLI": [
+     1.0,
+     7
+    ],
+    "tasksource/hate_speech18": [
+     0.8571,
+     7
+    ],
+    "tasksource/hans": [
+     0.7143,
+     7
+    ],
+    "tasksource/arct": [
+     0.4286,
+     7
+    ],
+    "EleutherAI/CEBaB": [
+     0.5714,
+     7
+    ],
+    "community-datasets/yahoo_answers_topics": [
+     0.4286,
+     7
+    ],
+    "jana4/turingbench-humanized": [
+     0.0,
+     7
+    ],
+    "dair-ai/emotion": [
+     0.8571,
+     7
+    ],
+    "pfb30/multi_woz_v22": [
+     0.8571,
+     7
+    ],
+    "tasksource/SDOH-NLI": [
+     0.8571,
+     7
+    ],
+    "tasksource/cycic_classification": [
+     0.7143,
+     7
+    ],
+    "neuralchemy/Prompt-injection-dataset": [
+     1.0,
+     7
+    ],
+    "allenai/swag": [
+     0.4286,
+     7
+    ],
+    "tasksource/cycic_multiplechoice": [
+     0.8571,
+     7
+    ],
+    "AndyChiang/cloth": [
+     0.5714,
+     7
+    ],
+    "IlyaGusev/headline_cause": [
+     0.8333,
+     6
+    ],
+    "legacy-datasets/banking77": [
+     1.0,
+     6
+    ],
+    "cornell-movie-review-data/rotten_tomatoes": [
+     0.6667,
+     6
+    ],
+    "SetFit/insincere-questions": [
+     0.8333,
+     6
+    ],
+    "community-datasets/proto_qa": [
+     0.3333,
+     6
+    ],
+    "tasksource/I2D2": [
+     0.6667,
+     6
+    ],
+    "sileod/mindgames": [
+     1.0,
+     6
+    ],
+    "fireworks-ai/logiqa": [
+     0.5,
+     6
+    ],
+    "tasksource/tracie": [
+     0.1667,
+     6
+    ],
+    "webis/args_me": [
+     0.6667,
+     6
+    ],
+    "tasksource/naturallogic": [
+     0.6,
+     5
+    ],
+    "joey234/nan-nli": [
+     0.4,
+     5
+    ],
+    "tasksource/folio": [
+     0.4,
+     5
+    ],
+    "theatticusproject/maud": [
+     1.0,
+     5
+    ],
+    "tasksource/cladder": [
+     0.6,
+     5
+    ],
+    "Dzeniks/hover": [
+     0.6,
+     5
+    ],
+    "tasksource/commonsense_qa_2.0": [
+     0.8,
+     5
+    ],
+    "tasksource/google_wellformed_query": [
+     0.6,
+     5
+    ],
+    "HannahRoseKirk/HatemojiBuild": [
+     0.6,
+     5
+    ],
+    "SetFit/toxic_conversations": [
+     1.0,
+     5
+    ],
+    "tasksource/acceptability-prediction": [
+     0.0,
+     5
+    ],
+    "mhardalov/exams": [
+     0.0,
+     4
+    ],
+    "google-deepmind/habermas_machine": [
+     0.25,
+     4
+    ],
+    "tasksource/feasibilityQA": [
+     0.75,
+     4
+    ],
+    "tasksource/starcon": [
+     0.75,
+     4
+    ],
+    "cambridgeltl/xcopa": [
+     1.0,
+     4
+    ],
+    "mteb/tweet_sentiment_multilingual": [
+     0.75,
+     4
+    ],
+    "oneonlee/cleansed_emocontext": [
+     0.0,
+     4
+    ],
+    "tasksource/subjectivity": [
+     0.5,
+     4
+    ],
+    "tasksource/clcd-english": [
+     0.5,
+     4
+    ],
+    "tasksource/mutual": [
+     0.75,
+     4
+    ],
+    "tasksource/webinstruct": [
+     0.75,
+     4
+    ],
+    "tasksource/TroFi": [
+     0.75,
+     4
+    ],
+    "LabHC/moral_stories": [
+     1.0,
+     4
+    ],
+    "coref-data/knowref_60k_raw": [
+     0.75,
+     4
+    ],
+    "google-research-datasets/circa": [
+     0.25,
+     4
+    ],
+    "NLI4CT-2024": [
+     1.0,
+     4
+    ],
+    "tasksource/acord": [
+     1.0,
+     4
+    ],
+    "tasksource/implicatures": [
+     0.75,
+     4
+    ],
+    "tasksource/mtop": [
+     0.75,
+     4
+    ],
+    "mteb/MassiveIntentClassification": [
+     0.75,
+     4
+    ],
+    "pietrolesci/robust_nli": [
+     0.3333,
+     3
+    ],
+    "deepset/prompt-injections": [
+     0.6667,
+     3
+    ],
+    "tweets-hate-speech-detection/tweets_hate_speech_detection": [
+     1.0,
+     3
+    ],
+    "webis/Touche23-ValueEval": [
+     1.0,
+     3
+    ],
+    "tasksource/websrc": [
+     0.6667,
+     3
+    ],
+    "tasksource/multilingual-sentiments": [
+     0.6667,
+     3
+    ],
+    "tasksource/humicroedit": [
+     0.3333,
+     3
+    ],
+    "tasksource/ethos": [
+     0.3333,
+     3
+    ],
+    "mteb/amazon_counterfactual": [
+     1.0,
+     3
+    ],
+    "hotpotqa/hotpot_qa": [
+     1.0,
+     3
+    ],
+    "wenhu/tab_fact": [
+     0.0,
+     3
+    ],
+    "nedjmaou/MLMA_hate_speech": [
+     0.6667,
+     3
+    ],
+    "google-research-datasets/poem_sentiment": [
+     0.0,
+     3
+    ],
+    "AndyChiang/dgen": [
+     1.0,
+     3
+    ],
+    "pkavumba/balanced-copa": [
+     0.6667,
+     3
+    ],
+    "tasksource/sbic": [
+     0.6667,
+     3
+    ],
+    "thagen/CNCv2": [
+     1.0,
+     3
+    ],
+    "tasksource/streusle": [
+     0.0,
+     2
+    ],
+    "tasksource/universal-joy": [
+     1.0,
+     2
+    ],
+    "tasksource/esci": [
+     0.0,
+     2
+    ],
+    "malmaud/onestop_qa": [
+     1.0,
+     2
+    ],
+    "NEUDM/mams": [
+     0.0,
+     2
+    ],
+    "tasksource/slurp": [
+     0.5,
+     2
+    ],
+    "wandb/RAGTruth-processed": [
+     0.5,
+     2
+    ],
+    "tasksource/syntactic-augmentation-nli": [
+     1.0,
+     2
+    ],
+    "PierreColombo/miam": [
+     1.0,
+     2
+    ],
+    "tasksource/wands": [
+     1.0,
+     2
+    ],
+    "tasksource/hlgd": [
+     1.0,
+     2
+    ],
+    "ludwigw/causal-reasoning-benchmarks": [
+     1.0,
+     2
+    ],
+    "tasksource/spider": [
+     1.0,
+     2
+    ],
+    "pietrolesci/robust_nli_li_ts": [
+     1.0,
+     2
+    ],
+    "orionweller/NevIR": [
+     1.0,
+     2
+    ],
+    "zapsdcn/hyperpartisan_news": [
+     0.5,
+     2
+    ],
+    "fhamborg/news_sentiment_newsmtsc": [
+     1.0,
+     2
+    ],
+    "tasksource/winodict": [
+     0.5,
+     2
+    ],
+    "nyu-mll/glue": [
+     1.0,
+     1
+    ],
+    "theatticusproject/cuad-qa": [
+     1.0,
+     1
+    ],
+    "12ml/e-CARE": [
+     1.0,
+     1
+    ],
+    "tasksource/sentfin": [
+     1.0,
+     1
+    ],
+    "nala-cub/americas_nli": [
+     0.0,
+     1
+    ],
+    "tasksource/autotnli": [
+     1.0,
+     1
+    ],
+    "community-datasets/re_dial": [
+     1.0,
+     1
+    ],
+    "allenai/quac": [
+     1.0,
+     1
+    ],
+    "idioms-collaboration/magpie": [
+     1.0,
+     1
+    ],
+    "Hate-speech-CNERG/hatexplain": [
+     0.0,
+     1
+    ],
+    "tasksource/discosense": [
+     0.0,
+     1
+    ],
+    "bhavnicksm/sentihood": [
+     1.0,
+     1
+    ],
+    "allenai/openbookqa": [
+     1.0,
+     1
+    ],
+    "tasksource/it-support-tickets": [
+     1.0,
+     1
+    ],
+    "emozilla/quality": [
+     0.0,
+     1
+    ],
+    "skg/toxigen-data": [
+     1.0,
+     1
+    ],
+    "rajpurkar/squad_v2": [
+     0.0,
+     1
+    ],
+    "allenai/prosocial-dialog": [
+     1.0,
+     1
+    ],
+    "tasksource/edos": [
+     1.0,
+     1
+    ],
+    "tasksource/scone": [
+     0.0,
+     1
+    ],
+    "tasksource/perspectrum": [
+     0.0,
+     1
+    ],
+    "michiel/xstance": [
+     1.0,
+     1
+    ],
+    "bigbio/hallmarks_of_cancer": [
+     1.0,
+     1
+    ],
+    "iSarcasmEval": [
+     0.0,
+     1
+    ]
+   },
+   "by_upstream_bucket_top": {
+    "tasksource/procedural-typed-decisions|2-4": [
+     0.7809,
+     324
+    ],
+    "tasksource/procedural-typed-decisions|5-9": [
+     0.7073,
+     82
+    ],
+    "dynabench/dynasent|2-4": [
+     0.8472,
+     72
+    ],
+    "cais/mmlu|2-4": [
+     0.7571,
+     70
+    ],
+    "Rowan/hellaswag|2-4": [
+     0.5571,
+     70
+    ],
+    "alisawuffles/WANLI|2-4": [
+     0.6618,
+     68
+    ],
+    "tasksource/procedural-typed-decisions|10-25": [
+     0.629,
+     62
+    ],
+    "massive|10-25": [
+     0.8448,
+     58
+    ],
+    "BPoMP (Benchmark of Perturbations of Metrical Poetry, Zenodo 7299879)|2-4": [
+     0.9298,
+     57
+    ],
+    "hover-nlp/hover|2-4": [
+     0.7193,
+     57
+    ],
+    "amazon-science/esci-data|2-4": [
+     0.6071,
+     56
+    ],
+    "allenai/winogrande|2-4": [
+     0.7636,
+     55
+    ],
+    "nvidia/When2Call|2-4": [
+     0.9259,
+     54
+    ],
+    "cfcolor (Colour Futures, University of Toronto)|2-4": [
+     0.5294,
+     51
+    ],
+    "clinc/oos-eval|26+": [
+     0.7843,
+     51
+    ],
+    "tasksource/doc-nli|2-4": [
+     0.88,
+     50
+    ],
+    "squad2|2-4": [
+     0.78,
+     50
+    ],
+    "multinli|2-4": [
+     0.78,
+     50
+    ],
+    "unigram/FOL-nli|2-4": [
+     0.44,
+     50
+    ],
+    "ACOS|2-4": [
+     0.8958,
+     48
+    ]
+   },
+   "reliability": [
+    {
+     "bin": 0,
+     "n": 28,
+     "conf": 0.0678,
+     "acc": 0.1071
+    },
+    {
+     "bin": 1,
+     "n": 105,
+     "conf": 0.1565,
+     "acc": 0.2381
+    },
+    {
+     "bin": 2,
+     "n": 153,
+     "conf": 0.2547,
+     "acc": 0.2026
+    },
+    {
+     "bin": 3,
+     "n": 305,
+     "conf": 0.3584,
+     "acc": 0.4525
+    },
+    {
+     "bin": 4,
+     "n": 333,
+     "conf": 0.4474,
+     "acc": 0.5616
+    },
+    {
+     "bin": 5,
+     "n": 750,
+     "conf": 0.5457,
+     "acc": 0.568
+    },
+    {
+     "bin": 6,
+     "n": 414,
+     "conf": 0.6454,
+     "acc": 0.6691
+    },
+    {
+     "bin": 7,
+     "n": 361,
+     "conf": 0.7465,
+     "acc": 0.7452
+    },
+    {
+     "bin": 8,
+     "n": 357,
+     "conf": 0.8502,
+     "acc": 0.8627
+    },
+    {
+     "bin": 9,
+     "n": 1194,
+     "conf": 0.9729,
+     "acc": 0.9464
+    }
+   ]
+  },
+  "risk_coverage": [
+   {
+    "coverage": 1.0,
+    "error": 0.3015,
+    "escalate_rate": 0.0,
+    "threshold": 0.042,
+    "norm_cost": 0.3215
+   },
+   {
+    "coverage": 0.95,
+    "error": 0.2753,
+    "escalate_rate": 0.05,
+    "threshold": 0.2553,
+    "norm_cost": 0.3305
+   },
+   {
+    "coverage": 0.9,
+    "error": 0.2531,
+    "escalate_rate": 0.1,
+    "threshold": 0.3524,
+    "norm_cost": 0.3458
+   },
+   {
+    "coverage": 0.8,
+    "error": 0.2228,
+    "escalate_rate": 0.2,
+    "threshold": 0.4607,
+    "norm_cost": 0.3942
+   },
+   {
+    "coverage": 0.7,
+    "error": 0.1929,
+    "escalate_rate": 0.3,
+    "threshold": 0.5322,
+    "norm_cost": 0.449
+   },
+   {
+    "coverage": 0.5,
+    "error": 0.113,
+    "escalate_rate": 0.5,
+    "threshold": 0.6734,
+    "norm_cost": 0.5665
+   }
+  ]
+ },
+ "ood": {
+  "raw_T1": {
+   "n": 6000,
+   "acc": 0.5608,
+   "nll": 1.1865,
+   "brier": 0.537,
+   "ece": 0.0414,
+   "mce": 0.0851,
+   "by_type": {
+    "choice": [
+     0.5613,
+     5724
+    ],
+    "noul": [
+     0.5507,
+     276
+    ]
+   },
+   "by_option_bucket": {
+    "2-4": [
+     0.6529,
+     4849
+    ],
+    "10-25": [
+     0.1855,
+     593
+    ],
+    "26+": [
+     0.1612,
+     546
+    ],
+    "5-9": [
+     0.0833,
+     12
+    ]
+   },
+   "by_upstream": {
+    "multilingual-discourse-hub/disrpt": [
+     0.1486,
+     1097
+    ],
+    "tasksource/social_i_qa": [
+     0.6946,
+     763
+    ],
+    "tasksource/oasst2_pairwise_rlhf_reward": [
+     0.7117,
+     659
+    ],
+    "corypaik/prost": [
+     0.4133,
+     450
+    ],
+    "pietrolesci/breaking_nli": [
+     0.8838,
+     439
+    ],
+    "tasksource/logical-entailment": [
+     0.5248,
+     404
+    ],
+    "GGLab/PARADISE": [
+     0.5447,
+     380
+    ],
+    "tasksource/jigsaw_toxicity": [
+     0.8947,
+     342
+    ],
+    "tasksource/help-nli": [
+     0.5833,
+     336
+    ],
+    "karanxa/agent-action-safety-dataset": [
+     0.6119,
+     286
+    ],
+    "nightingal3/fig-qa": [
+     0.6489,
+     225
+    ],
+    "mwong/fever-evidence-related": [
+     0.8977,
+     176
+    ],
+    "tasksource/winowhy": [
+     0.4094,
+     149
+    ],
+    "tasksource/equate": [
+     0.6083,
+     120
+    ],
+    "google-research-datasets/schema_guided_dstc8": [
+     0.5882,
+     68
+    ],
+    "McGill-NLP/FaithDial": [
+     0.2203,
+     59
+    ],
+    "sonos-nlu-benchmark/snips_built_in_intents": [
+     0.8936,
+     47
+    ]
+   },
+   "by_upstream_bucket_top": {
+    "tasksource/social_i_qa|2-4": [
+     0.6946,
+     763
+    ],
+    "tasksource/oasst2_pairwise_rlhf_reward|2-4": [
+     0.7117,
+     659
+    ],
+    "multilingual-discourse-hub/disrpt|10-25": [
+     0.1304,
+     552
+    ],
+    "multilingual-discourse-hub/disrpt|26+": [
+     0.1004,
+     478
+    ],
+    "corypaik/prost|2-4": [
+     0.4133,
+     450
+    ],
+    "pietrolesci/breaking_nli|2-4": [
+     0.8838,
+     439
+    ],
+    "tasksource/logical-entailment|2-4": [
+     0.5287,
+     401
+    ],
+    "GGLab/PARADISE|2-4": [
+     0.5447,
+     380
+    ],
+    "tasksource/jigsaw_toxicity|2-4": [
+     0.9,
+     340
+    ],
+    "tasksource/help-nli|2-4": [
+     0.5886,
+     333
+    ],
+    "karanxa/agent-action-safety-dataset|2-4": [
+     0.614,
+     285
+    ],
+    "nightingal3/fig-qa|2-4": [
+     0.6489,
+     225
+    ],
+    "mwong/fever-evidence-related|2-4": [
+     0.8977,
+     176
+    ],
+    "tasksource/winowhy|2-4": [
+     0.4094,
+     149
+    ],
+    "tasksource/equate|2-4": [
+     0.6083,
+     120
+    ],
+    "google-research-datasets/schema_guided_dstc8|26+": [
+     0.5882,
+     68
+    ],
+    "multilingual-discourse-hub/disrpt|2-4": [
+     0.6562,
+     64
+    ],
+    "McGill-NLP/FaithDial|2-4": [
+     0.2203,
+     59
+    ],
+    "sonos-nlu-benchmark/snips_built_in_intents|10-25": [
+     0.9268,
+     41
+    ],
+    "sonos-nlu-benchmark/snips_built_in_intents|2-4": [
+     0.6667,
+     6
+    ]
+   },
+   "reliability": [
+    {
+     "bin": 0,
+     "n": 285,
+     "conf": 0.0819,
+     "acc": 0.0667
+    },
+    {
+     "bin": 1,
+     "n": 558,
+     "conf": 0.139,
+     "acc": 0.1111
+    },
+    {
+     "bin": 2,
+     "n": 148,
+     "conf": 0.2543,
+     "acc": 0.2635
+    },
+    {
+     "bin": 3,
+     "n": 307,
+     "conf": 0.3546,
+     "acc": 0.355
+    },
+    {
+     "bin": 4,
+     "n": 399,
+     "conf": 0.45,
+     "acc": 0.4085
+    },
+    {
+     "bin": 5,
+     "n": 1272,
+     "conf": 0.5475,
+     "acc": 0.5409
+    },
+    {
+     "bin": 6,
+     "n": 770,
+     "conf": 0.6453,
+     "acc": 0.6234
+    },
+    {
+     "bin": 7,
+     "n": 550,
+     "conf": 0.7487,
+     "acc": 0.6673
+    },
+    {
+     "bin": 8,
+     "n": 567,
+     "conf": 0.8523,
+     "acc": 0.7672
+    },
+    {
+     "bin": 9,
+     "n": 1144,
+     "conf": 0.9574,
+     "acc": 0.8767
+    }
+   ]
+  },
+  "calibrated": {
+   "n": 6000,
+   "acc": 0.5608,
+   "nll": 1.1529,
+   "brier": 0.5326,
+   "ece": 0.0238,
+   "mce": 0.0763,
+   "by_type": {
+    "choice": [
+     0.5613,
+     5724
+    ],
+    "noul": [
+     0.5507,
+     276
+    ]
+   },
+   "by_option_bucket": {
+    "2-4": [
+     0.6529,
+     4849
+    ],
+    "10-25": [
+     0.1855,
+     593
+    ],
+    "26+": [
+     0.1612,
+     546
+    ],
+    "5-9": [
+     0.0833,
+     12
+    ]
+   },
+   "by_upstream": {
+    "multilingual-discourse-hub/disrpt": [
+     0.1486,
+     1097
+    ],
+    "tasksource/social_i_qa": [
+     0.6946,
+     763
+    ],
+    "tasksource/oasst2_pairwise_rlhf_reward": [
+     0.7117,
+     659
+    ],
+    "corypaik/prost": [
+     0.4133,
+     450
+    ],
+    "pietrolesci/breaking_nli": [
+     0.8838,
+     439
+    ],
+    "tasksource/logical-entailment": [
+     0.5248,
+     404
+    ],
+    "GGLab/PARADISE": [
+     0.5447,
+     380
+    ],
+    "tasksource/jigsaw_toxicity": [
+     0.8947,
+     342
+    ],
+    "tasksource/help-nli": [
+     0.5833,
+     336
+    ],
+    "karanxa/agent-action-safety-dataset": [
+     0.6119,
+     286
+    ],
+    "nightingal3/fig-qa": [
+     0.6489,
+     225
+    ],
+    "mwong/fever-evidence-related": [
+     0.8977,
+     176
+    ],
+    "tasksource/winowhy": [
+     0.4094,
+     149
+    ],
+    "tasksource/equate": [
+     0.6083,
+     120
+    ],
+    "google-research-datasets/schema_guided_dstc8": [
+     0.5882,
+     68
+    ],
+    "McGill-NLP/FaithDial": [
+     0.2203,
+     59
+    ],
+    "sonos-nlu-benchmark/snips_built_in_intents": [
+     0.8936,
+     47
+    ]
+   },
+   "by_upstream_bucket_top": {
+    "tasksource/social_i_qa|2-4": [
+     0.6946,
+     763
+    ],
+    "tasksource/oasst2_pairwise_rlhf_reward|2-4": [
+     0.7117,
+     659
+    ],
+    "multilingual-discourse-hub/disrpt|10-25": [
+     0.1304,
+     552
+    ],
+    "multilingual-discourse-hub/disrpt|26+": [
+     0.1004,
+     478
+    ],
+    "corypaik/prost|2-4": [
+     0.4133,
+     450
+    ],
+    "pietrolesci/breaking_nli|2-4": [
+     0.8838,
+     439
+    ],
+    "tasksource/logical-entailment|2-4": [
+     0.5287,
+     401
+    ],
+    "GGLab/PARADISE|2-4": [
+     0.5447,
+     380
+    ],
+    "tasksource/jigsaw_toxicity|2-4": [
+     0.9,
+     340
+    ],
+    "tasksource/help-nli|2-4": [
+     0.5886,
+     333
+    ],
+    "karanxa/agent-action-safety-dataset|2-4": [
+     0.614,
+     285
+    ],
+    "nightingal3/fig-qa|2-4": [
+     0.6489,
+     225
+    ],
+    "mwong/fever-evidence-related|2-4": [
+     0.8977,
+     176
+    ],
+    "tasksource/winowhy|2-4": [
+     0.4094,
+     149
+    ],
+    "tasksource/equate|2-4": [
+     0.6083,
+     120
+    ],
+    "google-research-datasets/schema_guided_dstc8|26+": [
+     0.5882,
+     68
+    ],
+    "multilingual-discourse-hub/disrpt|2-4": [
+     0.6562,
+     64
+    ],
+    "McGill-NLP/FaithDial|2-4": [
+     0.2203,
+     59
+    ],
+    "sonos-nlu-benchmark/snips_built_in_intents|10-25": [
+     0.9268,
+     41
+    ],
+    "sonos-nlu-benchmark/snips_built_in_intents|2-4": [
+     0.6667,
+     6
+    ]
+   },
+   "reliability": [
+    {
+     "bin": 0,
+     "n": 809,
+     "conf": 0.0718,
+     "acc": 0.1001
+    },
+    {
+     "bin": 1,
+     "n": 194,
+     "conf": 0.1247,
+     "acc": 0.201
+    },
+    {
+     "bin": 2,
+     "n": 102,
+     "conf": 0.2729,
+     "acc": 0.3039
+    },
+    {
+     "bin": 3,
+     "n": 361,
+     "conf": 0.3546,
+     "acc": 0.3795
+    },
+    {
+     "bin": 4,
+     "n": 421,
+     "conf": 0.4483,
+     "acc": 0.4466
+    },
+    {
+     "bin": 5,
+     "n": 1438,
+     "conf": 0.5468,
+     "acc": 0.564
+    },
+    {
+     "bin": 6,
+     "n": 731,
+     "conf": 0.644,
+     "acc": 0.6484
+    },
+    {
+     "bin": 7,
+     "n": 582,
+     "conf": 0.7491,
+     "acc": 0.7388
+    },
+    {
+     "bin": 8,
+     "n": 622,
+     "conf": 0.855,
+     "acc": 0.8248
+    },
+    {
+     "bin": 9,
+     "n": 740,
+     "conf": 0.9466,
+     "acc": 0.8932
+    }
+   ]
+  },
+  "risk_coverage": [
+   {
+    "coverage": 1.0,
+    "error": 0.4392,
+    "escalate_rate": 0.0,
+    "threshold": 0.041,
+    "norm_cost": 0.4592
+   },
+   {
+    "coverage": 0.95,
+    "error": 0.4137,
+    "escalate_rate": 0.05,
+    "threshold": 0.0657,
+    "norm_cost": 0.462
+   },
+   {
+    "coverage": 0.9,
+    "error": 0.3861,
+    "escalate_rate": 0.1,
+    "threshold": 0.082,
+    "norm_cost": 0.4655
+   },
+   {
+    "coverage": 0.8,
+    "error": 0.3381,
+    "escalate_rate": 0.2,
+    "threshold": 0.3335,
+    "norm_cost": 0.4865
+   },
+   {
+    "coverage": 0.7,
+    "error": 0.3019,
+    "escalate_rate": 0.3,
+    "threshold": 0.4771,
+    "norm_cost": 0.5253
+   },
+   {
+    "coverage": 0.5,
+    "error": 0.2437,
+    "escalate_rate": 0.5,
+    "threshold": 0.5719,
+    "norm_cost": 0.6318
+   }
+  ]
+ }
+}

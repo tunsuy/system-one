@@ -1,0 +1,52 @@
+{
+ "selection_rule": "lowest ckpt_dev NLL among candidates; test_ood never consulted",
+ "candidates": {
+  "snapshot_12439": {
+   "ckpt_dev_nll": 1.0539,
+   "ckpt_dev_acc": 0.5917
+  },
+  "snapshot_24878": {
+   "ckpt_dev_nll": 0.9684,
+   "ckpt_dev_acc": 0.6215
+  },
+  "snapshot_37317": {
+   "ckpt_dev_nll": 0.8404,
+   "ckpt_dev_acc": 0.6743
+  },
+  "snapshot_49756": {
+   "ckpt_dev_nll": 0.7781,
+   "ckpt_dev_acc": 0.6935
+  },
+  "final": {
+   "ckpt_dev_nll": 0.7776,
+   "ckpt_dev_acc": 0.6943
+  },
+  "best": {
+   "ckpt_dev_nll": 0.7776,
+   "ckpt_dev_acc": 0.6943
+  },
+  "avg_last2": {
+   "ckpt_dev_nll": 0.778,
+   "ckpt_dev_acc": 0.694
+  },
+  "soup_all": {
+   "ckpt_dev_nll": 0.7831,
+   "ckpt_dev_acc": 0.6787
+  },
+  "base_blend_0.3": {
+   "ckpt_dev_nll": 0.7586,
+   "ckpt_dev_acc": 0.7015
+  },
+  "base_blend_0.5": {
+   "ckpt_dev_nll": 0.787,
+   "ckpt_dev_acc": 0.6827
+  }
+ },
+ "winner": "base_blend_0.3",
+ "snapshots_used": [
+  "snapshot_12439",
+  "snapshot_24878",
+  "snapshot_37317",
+  "snapshot_49756"
+ ]
+}
